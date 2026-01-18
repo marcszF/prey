@@ -1,0 +1,27 @@
+{
+  "selection_mode": "priority",
+  "preferred_creatures": [
+    "Cobra",
+    "Ferumbras",
+    "Asura",
+    "Glooth Bandit",
+    "Plaguesmith",
+    "Spawn of Urgith",
+    "Demon"
+  ],
+  "min_priority": 7,
+  "bonus_preferences": {
+    "damage": 10,
+    "defense": 8,
+    "experience": 9,
+    "loot": 10
+  },
+  "auto_reroll": true,
+  "max_reroll_attempts": 3,
+  "blacklist": [
+    "Rat",
+    "Orc",
+    "Skeleton",
+    "Giant Spider"
+  ]
+}

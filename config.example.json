@@ -1,0 +1,21 @@
+{
+  "selection_mode": "experience",
+  "preferred_creatures": [
+    "Cobra",
+    "Asura",
+    "Demon"
+  ],
+  "min_priority": 5,
+  "bonus_preferences": {
+    "damage": 10,
+    "defense": 5,
+    "experience": 10,
+    "loot": 7
+  },
+  "auto_reroll": false,
+  "max_reroll_attempts": 2,
+  "blacklist": [
+    "Rat",
+    "Skeleton"
+  ]
+}

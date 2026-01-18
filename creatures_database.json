@@ -1,0 +1,249 @@
+{
+  "creatures": [
+    {
+      "name": "Ancient Scarab",
+      "category": "high_profit",
+      "priority": 8,
+      "loot_value": "high",
+      "exp_value": "medium"
+    },
+    {
+      "name": "Asura",
+      "category": "high_profit",
+      "priority": 9,
+      "loot_value": "very_high",
+      "exp_value": "high"
+    },
+    {
+      "name": "Banshee",
+      "category": "medium_profit",
+      "priority": 6,
+      "loot_value": "medium",
+      "exp_value": "medium"
+    },
+    {
+      "name": "Behemoth",
+      "category": "high_profit",
+      "priority": 7,
+      "loot_value": "high",
+      "exp_value": "high"
+    },
+    {
+      "name": "Blood Beast",
+      "category": "medium_profit",
+      "priority": 5,
+      "loot_value": "medium",
+      "exp_value": "medium"
+    },
+    {
+      "name": "Carniphila",
+      "category": "low_profit",
+      "priority": 3,
+      "loot_value": "low",
+      "exp_value": "low"
+    },
+    {
+      "name": "Cobra",
+      "category": "high_profit",
+      "priority": 10,
+      "loot_value": "very_high",
+      "exp_value": "very_high"
+    },
+    {
+      "name": "Demon",
+      "category": "high_profit",
+      "priority": 9,
+      "loot_value": "very_high",
+      "exp_value": "high"
+    },
+    {
+      "name": "Dragon",
+      "category": "medium_profit",
+      "priority": 5,
+      "loot_value": "medium",
+      "exp_value": "medium"
+    },
+    {
+      "name": "Dragon Lord",
+      "category": "high_profit",
+      "priority": 7,
+      "loot_value": "high",
+      "exp_value": "high"
+    },
+    {
+      "name": "Draken Abomination",
+      "category": "high_profit",
+      "priority": 8,
+      "loot_value": "high",
+      "exp_value": "high"
+    },
+    {
+      "name": "Dwarf Geomancer",
+      "category": "low_profit",
+      "priority": 3,
+      "loot_value": "low",
+      "exp_value": "low"
+    },
+    {
+      "name": "Elder Wyrm",
+      "category": "high_profit",
+      "priority": 7,
+      "loot_value": "high",
+      "exp_value": "high"
+    },
+    {
+      "name": "Ferumbras",
+      "category": "boss",
+      "priority": 10,
+      "loot_value": "very_high",
+      "exp_value": "very_high"
+    },
+    {
+      "name": "Frost Dragon",
+      "category": "high_profit",
+      "priority": 8,
+      "loot_value": "high",
+      "exp_value": "high"
+    },
+    {
+      "name": "Giant Spider",
+      "category": "low_profit",
+      "priority": 2,
+      "loot_value": "low",
+      "exp_value": "low"
+    },
+    {
+      "name": "Glooth Bandit",
+      "category": "high_profit",
+      "priority": 9,
+      "loot_value": "very_high",
+      "exp_value": "high"
+    },
+    {
+      "name": "Grim Reaper",
+      "category": "high_profit",
+      "priority": 8,
+      "loot_value": "high",
+      "exp_value": "high"
+    },
+    {
+      "name": "Hero",
+      "category": "medium_profit",
+      "priority": 5,
+      "loot_value": "medium",
+      "exp_value": "high"
+    },
+    {
+      "name": "Hydra",
+      "category": "high_profit",
+      "priority": 7,
+      "loot_value": "high",
+      "exp_value": "medium"
+    },
+    {
+      "name": "Juggernaut",
+      "category": "high_profit",
+      "priority": 8,
+      "loot_value": "high",
+      "exp_value": "high"
+    },
+    {
+      "name": "Lich",
+      "category": "medium_profit",
+      "priority": 5,
+      "loot_value": "medium",
+      "exp_value": "medium"
+    },
+    {
+      "name": "Medusa",
+      "category": "high_profit",
+      "priority": 8,
+      "loot_value": "high",
+      "exp_value": "high"
+    },
+    {
+      "name": "Nightmare",
+      "category": "medium_profit",
+      "priority": 6,
+      "loot_value": "medium",
+      "exp_value": "medium"
+    },
+    {
+      "name": "Orc",
+      "category": "low_profit",
+      "priority": 1,
+      "loot_value": "very_low",
+      "exp_value": "very_low"
+    },
+    {
+      "name": "Plaguesmith",
+      "category": "high_profit",
+      "priority": 9,
+      "loot_value": "very_high",
+      "exp_value": "high"
+    },
+    {
+      "name": "Rat",
+      "category": "low_profit",
+      "priority": 1,
+      "loot_value": "very_low",
+      "exp_value": "very_low"
+    },
+    {
+      "name": "Rotworm",
+      "category": "low_profit",
+      "priority": 2,
+      "loot_value": "low",
+      "exp_value": "low"
+    },
+    {
+      "name": "Serpent Spawn",
+      "category": "high_profit",
+      "priority": 8,
+      "loot_value": "high",
+      "exp_value": "high"
+    },
+    {
+      "name": "Skeleton",
+      "category": "low_profit",
+      "priority": 1,
+      "loot_value": "very_low",
+      "exp_value": "very_low"
+    },
+    {
+      "name": "Spectre",
+      "category": "medium_profit",
+      "priority": 6,
+      "loot_value": "medium",
+      "exp_value": "high"
+    },
+    {
+      "name": "Spawn of Urgith",
+      "category": "high_profit",
+      "priority": 9,
+      "loot_value": "very_high",
+      "exp_value": "high"
+    },
+    {
+      "name": "Vampire",
+      "category": "medium_profit",
+      "priority": 6,
+      "loot_value": "medium",
+      "exp_value": "medium"
+    },
+    {
+      "name": "Warlock",
+      "category": "high_profit",
+      "priority": 7,
+      "loot_value": "high",
+      "exp_value": "high"
+    },
+    {
+      "name": "Wyrm",
+      "category": "high_profit",
+      "priority": 7,
+      "loot_value": "high",
+      "exp_value": "high"
+    }
+  ]
+}
